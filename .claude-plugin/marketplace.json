@@ -1,0 +1,37 @@
+{
+  "name": "audit-skills",
+  "owner": { "name": "zeusgromx" },
+  "metadata": {
+    "description": "Audit skills for AI coding agents: security, performance (Core Web Vitals), accessibility (WCAG 2.2) and privacy. Each one finds, fixes, verifies and reports."
+  },
+  "plugins": [
+    {
+      "name": "security-25",
+      "source": { "source": "git-subdir", "url": "https://github.com/zeusgromx/security-25.git", "path": "plugins/security-25" },
+      "description": "25-point security audit and hardening: SQLi, XSS, IDOR, leaked keys, CORS, headers, cookies, rate limits and more. Finds, fixes, tests, reports.",
+      "category": "security",
+      "homepage": "https://github.com/zeusgromx/security-25"
+    },
+    {
+      "name": "web-vitals-audit",
+      "source": { "source": "git-subdir", "url": "https://github.com/zeusgromx/web-vitals-audit.git", "path": "plugins/web-vitals-audit" },
+      "description": "Core Web Vitals audit: finds and fixes LCP, CLS and INP problems (lazy heroes, unsized images, render-blocking scripts, fonts, long tasks) and re-measures.",
+      "category": "performance",
+      "homepage": "https://github.com/zeusgromx/web-vitals-audit"
+    },
+    {
+      "name": "a11y-audit",
+      "source": { "source": "git-subdir", "url": "https://github.com/zeusgromx/a11y-audit.git", "path": "plugins/a11y-audit" },
+      "description": "Accessibility audit (WCAG 2.2 AA, EAA/ADA): alt text, labels, keyboard access, focus, contrast, zoom, headings. Fixes, verifies, plus a manual checklist.",
+      "category": "accessibility",
+      "homepage": "https://github.com/zeusgromx/a11y-audit"
+    },
+    {
+      "name": "kvkk-denetim",
+      "source": { "source": "git-subdir", "url": "https://github.com/zeusgromx/kvkk-audit.git", "path": "plugins/kvkk-denetim" },
+      "description": "Privacy compliance audit for Turkey's KVKK (Law 6698), in Turkish: cookie consent, privacy notices, explicit consent, logs, national ID numbers, cross-border transfers.",
+      "category": "privacy",
+      "homepage": "https://github.com/zeusgromx/kvkk-audit"
+    }
+  ]
+}
